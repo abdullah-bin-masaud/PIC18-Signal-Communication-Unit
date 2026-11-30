@@ -1,3 +1,5 @@
+> **This project now lives in [Embedded-Labs/pic18-signal-unit](https://github.com/abdullah-bin-masaud/Embedded-Labs/tree/main/pic18-signal-unit)** (history kept). This repository is archived.
+
 # PIC18 Microcontroller Signal Communication Unit
 
 An embedded systems engineering project featuring interrupt-driven signal acquisition, hardware debouncing, non-volatile EEPROM telemetry logging, and UART serial transmission for the Microchip **PIC18F4550** microcontroller.
